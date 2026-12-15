@@ -1,6 +1,6 @@
-# Moral Cues in Visual Disinformation
+# Seeing Morality in Images
 
-> **Moral Cues in Visual Disinformation: Visual Event Schemas and Moral Recontextualization of Authentic Images**
+> **Seeing Morality in Images: Moral Schemas in Cheap Visual Misinformation**
 >
 > Status: Work in progress
 > This is my undergraduate thesis topic. I hope to finish and submit it within December! It is the one I feel best about so far!
